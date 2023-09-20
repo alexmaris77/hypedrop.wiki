@@ -30,11 +30,11 @@ Ordering a mystery box can be an exciting and fun experience, but it's important
 
 **Quality and Condition:** Even if the items in the box are not scams, they may not meet your expectations in terms of quality or condition. You could end up with damaged or subpar goods.
 
-Waste of Money: Mystery boxes often come at a fixed price, and you may end up paying more for the items inside than their actual value. This can result in a waste of money.
+**Waste of Money**: Mystery boxes often come at a fixed price, and you may end up paying more for the items inside than their actual value. This can result in a waste of money.
 
-Personal Preferences: What's exciting for one person might not be exciting for another. Mystery boxes are essentially a gamble, and you might not get items that align with your personal tastes or interests.
+**Personal Preferences:** What's exciting for one person might not be exciting for another. Mystery boxes are essentially a gamble, and you might not get items that align with your personal tastes or interests.
 
-**Ethical Concerns: **In some cases, mystery boxes might contain items that raise ethical concerns, such as products from questionable sources or items that promote harmful behaviors.
+**Ethical Concerns:** In some cases, mystery boxes might contain items that raise ethical concerns, such as products from questionable sources or items that promote harmful behaviors.
 
 **Environmental Impact:** Receiving items you don't want or need can contribute to unnecessary waste. This can be especially concerning if the items are not easily recyclable or if they end up in a landfill.
 
