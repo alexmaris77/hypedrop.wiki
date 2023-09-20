@@ -24,7 +24,7 @@ You can find more about Hypedrop here:
 
 Ordering a mystery box can be an exciting and fun experience, but it's important to exercise caution for several reasons:
 
-**Unknown Contents: **The primary allure of a mystery box is that you don't know what's inside. This element of surprise can be thrilling, but it also means you're taking a risk. You might receive items that you have no use for or that you find disappointing.
+**Unknown Contents:** The primary allure of a mystery box is that you don't know what's inside. This element of surprise can be thrilling, but it also means you're taking a risk. You might receive items that you have no use for or that you find disappointing.
 
 **Scams:** Some sellers take advantage of the mystery box concept to scam buyers. They might promise valuable or rare items but deliver low-quality or worthless items instead. Always research the seller and read reviews before making a purchase.
 
