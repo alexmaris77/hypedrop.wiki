@@ -16,3 +16,7 @@ Many of these platforms have social features that allow users to share their unb
 
 It's important to note that the concept of mystery boxes, especially in the context of streetwear and sneakers, has gained popularity in recent years. However, it's also associated with risks, as the value of the items received may not always match the amount spent on the mystery boxes. Users should approach such platforms with caution and be aware of the potential for both winning valuable items and receiving less valuable ones.
 
+You can find more about Hypedrop here:
+* [Hypedrop promo codes on Medium](https://medium.com/@kona3_52443/hypedrop-promo-codes-for-hypedrop-free-box-may-2023-9178feae8d4e)
+* [Hypedrop codes from Aeroshield](https://aeroshield.me/hypedrop-promo-codes/)
+
