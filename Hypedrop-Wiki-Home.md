@@ -20,3 +20,32 @@ You can find more about Hypedrop here:
 * [Hypedrop promo codes on Medium](https://medium.com/@kona3_52443/hypedrop-promo-codes-for-hypedrop-free-box-may-2023-9178feae8d4e)
 * [Hypedrop codes from Aeroshield](https://aeroshield.me/hypedrop-promo-codes/)
 
+## Why you need to be attentive when ordering a Mystery box
+
+Ordering a mystery box can be an exciting and fun experience, but it's important to exercise caution for several reasons:
+
+Unknown Contents: The primary allure of a mystery box is that you don't know what's inside. This element of surprise can be thrilling, but it also means you're taking a risk. You might receive items that you have no use for or that you find disappointing.
+
+Scams: Some sellers take advantage of the mystery box concept to scam buyers. They might promise valuable or rare items but deliver low-quality or worthless items instead. Always research the seller and read reviews before making a purchase.
+
+Quality and Condition: Even if the items in the box are not scams, they may not meet your expectations in terms of quality or condition. You could end up with damaged or subpar goods.
+
+Waste of Money: Mystery boxes often come at a fixed price, and you may end up paying more for the items inside than their actual value. This can result in a waste of money.
+
+Personal Preferences: What's exciting for one person might not be exciting for another. Mystery boxes are essentially a gamble, and you might not get items that align with your personal tastes or interests.
+
+Ethical Concerns: In some cases, mystery boxes might contain items that raise ethical concerns, such as products from questionable sources or items that promote harmful behaviors.
+
+Environmental Impact: Receiving items you don't want or need can contribute to unnecessary waste. This can be especially concerning if the items are not easily recyclable or if they end up in a landfill.
+
+Financial Consequences: If you order multiple mystery boxes or make impulsive purchases, it can have financial consequences. You might overspend and strain your budget.
+
+To make a more informed decision when ordering a mystery box, consider the following precautions:
+
+Research the seller and read reviews from previous customers.
+Set a budget to avoid overspending.
+Be aware of your own preferences and whether you're willing to take the risk.
+Understand the return and refund policies in case you're unsatisfied with the contents.
+Consider the environmental impact and whether the items are likely to be useful to you.
+In conclusion, while mystery boxes can be entertaining, it's crucial to approach them with caution to avoid disappointment, scams, or financial regrets.
+
